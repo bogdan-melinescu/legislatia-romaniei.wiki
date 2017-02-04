@@ -16,9 +16,9 @@ Fiecare commit ar trebui ca contina:
 
 Detalii legate de commitul in sine:
 - Gitul face diferenta intre author si commiter. numele si data commiterului nu avem cum sa o schimbam fara sa schimbam configul global Git, dar ce putem face e sa schimbam numele si data autorului
-- eu folosesc Git Extensions pentru vizualizare mai usoara copacului (merge oricare) dat commitul in sine il fac din command line folosint commandata de genul asta: `git commit -m "ORDONANŢĂ DE URGENŢĂ nr. 18 din 18 mai 2016" --author="Guvern <info@guvern.ro>" --date="18.05.2016"` 
+- eu folosesc Git Extensions pentru vizualizare mai usoara a arborelui (merge oricare) dat commitul in sine il fac din command line folosint commandata de genul asta: `git commit -m "ORDONANŢĂ DE URGENŢĂ nr. 18 din 18 mai 2016" --author="Guvern <info@guvern.ro>" --date="18.05.2016"` 
 - `--author` trebe sa contina un string de forma "Nume <email>" spre exemplu "Parlament <info@parlament.ro>" "Guvern <info@guvern.ro>" (nota: mailurile nu sunt reale, sunt folosite doar de umplutura)
-- `--date` trebe sa contina un string cu data de forma "DD.MM.YYYY", utila pentru cand ne uitam la copac si vedem toate modificarile cu "9 years ago" "4 days ago" etc.
+- `--date` trebe sa contina un string cu data de forma "DD.MM.YYYY", utila pentru cand ne uitam la arbore si vedem toate modificarile cu "9 years ago" "4 days ago" etc.
 - la `-m` (mesajul commitului) ar fi bine sa punem mai multe detalii, dar arata ciudat din linia de comanda asa ca eu obisnuiesc sa intru in Git GUI Client si sa dau "Ammend last commit" in care mai adaug semnatura actului, spre exemplu Presedintele Camerei Deputatilor si Presedintele senatului pentru lege, Prim-ministru si ministrii semnatar pentru ordonante de urgenta etc (gasesti pe oamenii implicati la sfarsitul documentului)
 
 Pentru exemple, branchu-ul "codul-penal" e la dispozitia voastra.
